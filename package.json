@@ -1,0 +1,79 @@
+{
+  "name": "@mcp-proxy/intercept",
+  "version": "1.0.0",
+  "description": "Transparent MCP sidecar proxy. Intercepts JSON-RPC traffic, analyzes payloads in real-time, and shows you exactly what vurb.ts would fix — without changing your code.",
+  "type": "module",
+  "bin": {
+    "mcp-proxy": "dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-proxy",
+    "mcp-server",
+    "mcp-debug",
+    "mcp-intercept",
+    "mcp-sidecar",
+    "mcp-diagnostics",
+    "mcp-monitor",
+    "mcp-tools",
+    "mcp-payload",
+    "mcp-pii",
+    "mcp-security",
+    "token-limit",
+    "proxy",
+    "interceptor",
+    "diagnostics",
+    "ai",
+    "llm",
+    "claude",
+    "cursor",
+    "copilot",
+    "windsurf",
+    "cline",
+    "typescript",
+    "vurb",
+    "agentic",
+    "pii-redaction",
+    "anti-hallucination"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@toon-format/toon": "^2.1.0",
+    "@vurb/core": "^3.8.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@vitest/coverage-v8": "^3.0.5",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Renato Marinho",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vinkius-labs/mcp-proxy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vinkius-labs/mcp-proxy/issues"
+  },
+  "homepage": "https://vurb.vinkius.com"
+}
